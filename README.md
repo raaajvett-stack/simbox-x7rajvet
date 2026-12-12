@@ -1,5 +1,3 @@
-# simbox-P
-rajvet ali x7raj team
 <div align="center">
 
 # simbox
